@@ -1,0 +1,11 @@
+{
+  "name": "scanley",
+  "version": "1.0.1",
+  "description": "Review website fixes and AI search visibility, draft content and plan CRM follow-ups with your Marketing Brain.",
+  "mcpServers": {
+    "scanley": {
+      "type": "http",
+      "url": "https://meetscanley.com/mcp"
+    }
+  }
+}

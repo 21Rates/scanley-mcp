@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.meetscanley/scanley",
+  "title": "Scanley",
+  "description": "Track AI search visibility, review website fixes and plan CRM follow-ups with Marketing Brain notes.",
+  "version": "1.0.1",
+  "websiteUrl": "https://meetscanley.com/coding-agents",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://meetscanley.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://meetscanley.com/branding/scanley/scanley-icon-1024.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ]
+}
